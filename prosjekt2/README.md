@@ -17,7 +17,7 @@ Legg følgende i en .env-fil: NASA_API_KEY=<din_nøkkel>
 
 **Near_earth_object** henter informasjon om asteroider som passerer nærme jorda i et gitt datointervall.  
 Dette programmet bruker samme API-nøkkel via keyring.  
-bash  
+```bash```   
 keyring set nasa api-key
 
 
