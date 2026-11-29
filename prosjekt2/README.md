@@ -1,10 +1,10 @@
 # Fagskolen Viken - Programmering
 # Arbeidskrav 2 
 # Endringer    
-I dette prosjektet har jeg valgt å bytte ut **NVE** oppgaven med **Near_earth_object**.  
+I dette prosjektet har jeg valgt å bytte ut **NVE**-oppgaven med **Near_earth_object**.  
 
-bash   
-Git pull ....  
+```bash```   
+Git clone https://github.com/mortenhem/Programmering.git   
 python -m venv .venv  
 source .venv/bin/activate  
 pip install -r requirements.txt
@@ -13,7 +13,7 @@ Prosjektet består av to deler - **Astronomy_picture** og **Near_earth_object**.
 
 **Astronomy_picture** viser dagens  bilde fra NASA.  
 Programmet trenger en API-nøkkel som hentes her: https://api.nasa.gov/.  
-Legg følgende i en .env fil: NASA_API_KEY=<din_nøkkel>
+Legg følgende i en .env-fil: NASA_API_KEY=<din_nøkkel>
 
 **Near_earth_object** henter informasjon om asteroider som passerer nærme jorda i et gitt datointervall.  
 Dette programmet bruker samme API-nøkkel via keyring.  
